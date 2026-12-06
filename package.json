@@ -64,13 +64,13 @@
     "esbuild": "^0.28.1"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.0.2",
     "audit-ci": "^7.1.0",
-    "concurrently": "^10.0.3",
+    "concurrently": "^10.1.0",
     "cross-env": "^10.1.0",
-    "lint-staged": "^17.6.0",
+    "lint-staged": "^17.6.3",
     "openapi-typescript": "^7.4.4",
-    "prettier": "^3.9.10"
+    "prettier": "^3.10.2"
   }
 }
