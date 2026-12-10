@@ -43,7 +43,7 @@
     "socks-proxy-agent": "^8.0.5",
     "ssh2": "^1.17.0",
     "undici": "^8.12.3",
-    "ws": "^8.22.0",
+    "ws": "^8.23.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
